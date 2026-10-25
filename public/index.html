@@ -60,6 +60,10 @@
   .top { display: flex; align-items: center; justify-content: space-between; height: 64px; margin-top: env(safe-area-inset-top); }
   .logo { display: inline-flex; align-items: center; gap: 8px; font-weight: 650; letter-spacing: -0.01em; text-decoration: none; }
   .logo b { color: var(--accent); font-weight: 400; letter-spacing: 0; }
+  .crumbs { display: inline-flex; align-items: center; gap: 8px; }
+  .crumbs i { font-style: normal; color: var(--ink-3); }
+  .home { color: var(--ink-2); text-decoration: none; }
+  @media (hover: hover) and (pointer: fine) { .home:hover { color: var(--ink); } }
   .utils { display: flex; align-items: center; gap: 2px; margin-right: -8px; }
   .ghost { height: 40px; min-width: 40px; padding: 0 12px; display: inline-grid; place-items: center; border: 0; border-radius: 999px; background: none; color: var(--ink-2); font-size: 14px; text-decoration: none; transition: color 0.2s var(--ease), background-color 0.2s var(--ease); }
   .ghost.icon { padding: 0; }
@@ -271,7 +275,7 @@
 </svg>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="./"><b aria-hidden="true">⣰⣷</b>spark</a>
+    <span class="crumbs"><a class="home" href="/">taylor.fyi</a><i aria-hidden="true">/</i><a class="logo" href="./"><b aria-hidden="true">⣰⣷</b>spark</a></span>
     <nav class="utils">
       <a class="ghost icon" href="https://github.com/gtmcknight/spark" aria-label="Source on GitHub"><svg aria-hidden="true"><use href="#mark-github"/></svg></a>
       <button class="ghost icon" id="theme" type="button" aria-label="Day mode"></button>
