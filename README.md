@@ -1,6 +1,6 @@
 # spark
 
-Sparklines made of text, for your X bio or a post: GitHub activity, AI token usage, a coin's price, or your own numbers. Make one at **[spark.rhps.fun](https://spark.rhps.fun)**, or let this repo redraw it in your bio twice a day.
+Sparklines made of text, for your X bio or a post: GitHub activity, AI token usage, a coin's price, or your own numbers. Make one at **[taylor.fyi/spark](https://taylor.fyi/spark)**, or let this repo redraw it in your bio twice a day.
 
 ```
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣾⣷⡀⠀⣤⣤⡀⠀⠀⢀⣀⠀⠀⠀ 10/15 8pm
@@ -14,7 +14,7 @@ Each chart character is a braille pattern: a 2 by 4 grid of dots, so a line of t
 ## Keep your bio live
 
 1. **Fork this repo.** In your fork, open the Actions tab and turn workflows on. GitHub leaves them off in new forks.
-2. **Edit `config.json`.** Put your GitHub handle in `github`, or a coin's ticker or address in `coin`. [spark.rhps.fun](https://spark.rhps.fun) writes one for you.
+2. **Edit `config.json`.** Put your GitHub handle in `github`, or a coin's ticker or address in `coin`. [taylor.fyi/spark](https://taylor.fyi/spark) writes one for you.
 3. **Open your fork's secrets.** Settings → Secrets and variables → Actions. Leave the tab open for the next step.
 4. **Make an X app and add its keys.** In the [X Developer Console](https://console.x.com), create an app and set its user authentication to **Read and write**. Generate its API key and secret, then an access token and secret for your account. X shows each secret once, so add each as a New repository secret as it appears: `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`.
 5. **Run it once.** Actions → Update bio → Run workflow. After that it runs twice a day.

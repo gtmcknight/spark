@@ -14,6 +14,8 @@ import { github, tokens } from "../../public/lib/sources.js";
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    // spark moved to taylor.fyi/spark; old links follow it there
+    if (url.hostname === "spark.rhps.fun" && !url.pathname.startsWith("/api/")) return Response.redirect(`https://taylor.fyi/spark${url.pathname}${url.search}`, 301);
     const gh = url.pathname.match(/^\/api\/github\/([^/]+)$/);
     if (gh) {
       try {
